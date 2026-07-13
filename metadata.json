@@ -1,0 +1,6 @@
+{
+  "name": "بوابة وزارة التربية والتعليم المصرية",
+  "description": "الموقع الرسمي لوزارة التربية والتعليم والتعليم الفني - خدمات الطلاب وأولياء الأمور، الاستعلام عن النتائج، والتسجيل الإلكتروني للمصروفات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
